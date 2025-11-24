@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gus and Moes | Premium Steak QSR</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts (Inter) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Apply the Inter font family */
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* A little extra flair for the h1 */
+        h1 {
+            font-weight: 900; /* Extra bold for main headings */
+        }
+    </style>
+
+    <!-- Configuration for Tailwind -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            light: '#fde68a', // A light, buttery yellow
+                            DEFAULT: '#f59e0b', // A warm, inviting amber
+                            dark: '#b45309' // A deep, rich rust
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-white text-gray-800 antialiased">
+
+    <!-- Header & Navigation -->
+    <header class="bg-white/90 backdrop-blur-sm sticky top-0 z-50 shadow-lg shadow-gray-200/50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <!-- Logo / Brand Name -->
+            <a href="#" class="text-3xl font-bold text-gray-900">
+                Gus <span class="text-brand-DEFAULT">&</span> Moes
+            </a>
+            
+            <!-- Desktop Navigation Links -->
+            <div class="hidden md:flex space-x-6">
+                <a href="#menu" class="text-gray-600 hover:text-brand-dark transition duration-300">Menu</a>
+                <a href="#vibe" class="text-gray-600 hover:text-brand-dark transition duration-300">Our Vibe</a>
+                <a href="#online" class="text-gray-600 hover:text-brand-dark transition duration-300">Order Online</a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-button" class="md:hidden p-2 rounded-md text-gray-600 hover:text-brand-dark focus:outline-none">
+                <!-- Hamburger Icon -->
+                <svg id="icon-open" class="w-6 h-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+                <!-- Close Icon (Hidden by default) -->
+                <svg id="icon-close" class="w-6 h-6 hidden" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                </svg>
+            </button>
+        </nav>
+
+        <!-- Mobile Menu (Hidden by default) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white absolute w-full shadow-xl border-t border-gray-100">
+            <a href="#menu" class="block px-6 py-3 text-gray-700 hover:bg-yellow-50 transition duration-300">Menu</a>
+            <a href="#vibe" class="block px-6 py-3 text-gray-700 hover:bg-yellow-50 transition duration-300">Our Vibe</a>
+            <a href="#online" class="block px-6 py-3 text-gray-700 hover:bg-yellow-50 transition duration-300">Order Online</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Section 1: Hero -->
+        <section class="relative h-[70vh] min-h-[400px] flex items-center justify-center text-center text-white px-6">
+            <!-- Background Image with Dark Overlay -->
+            <div class="absolute inset-0">
+                <img src="https://placehold.co/1600x900/2c2c2c/f59e0b?text=Premium+Steak" 
+                     alt="A perfectly cooked cut of steak" 
+                     class="w-full h-full object-cover opacity-30">
+                <div class="absolute inset-0 bg-gray-900/60"></div>
+            </div>
+            
+            <!-- Hero Content -->
+            <div class="relative z-10">
+                <h1 class="text-5xl md:text-7xl mb-4 text-shadow-lg">Premium Steak. Redefined for Speed.</h1>
+                <p class="text-xl md:text-2xl text-gray-200 max-w-3xl mx-auto">
+                    Fueling your busy life with mouthwatering, high-quality cuts.
+                </p>
+                <a href="#menu" class="mt-8 inline-block bg-brand-DEFAULT text-gray-900 font-bold py-3 px-8 rounded-lg text-lg hover:bg-brand-light transition duration-300 shadow-lg">
+                    See The Menu
+                </a>
+            </div>
+        </section>
+
+        <!-- Section 2: Our Mission -->
+        <section id="mission" class="bg-gray-50">
+            <div class="container mx-auto px-6 py-20 text-center max-w-3xl">
+                <h2 class="text-3xl md:text-4xl font-bold mb-6 text-brand-dark">Our Mission</h2>
+                <p class="text-xl md:text-2xl text-gray-700 italic leading-relaxed">
+                    "To redefine steak for the modern, health-conscious customer by delivering premium, mouthwatering cuts that fuel busy lives without compromising on taste or quality."
+                </p>
+            </div>
+        </section>
+
+        <!-- Section 3: The Menu -->
+        <section id="menu" class="py-20">
+            <div class="container mx-auto px-6">
+                <h2 class="text-4xl md:text-5xl font-bold text-center mb-12">Fuel Your Day</h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Menu Item Card -->
+                    <div class="bg-white rounded-lg shadow-lg p-6 transition-all duration-300 hover:shadow-brand-light/50 hover:scale-[1.02]">
+                        <h3 class="text-2xl font-bold mb-2 text-brand-dark">The Classic Steak Bowl</h3>
+                        <p class="text-gray-600 mb-4">Sliced Sirloin, quinoa, roasted broccoli, and a chimichurri drizzle.</p>
+                        <span class="text-xl font-bold text-gray-900">$14.99</span>
+                    </div>
+
+                    <!-- Menu Item Card -->
+                    <div class="bg-white rounded-lg shadow-lg p-6 transition-all duration-300 hover:shadow-brand-light/50 hover:scale-[1.02]">
+                        <h3 class="text-2xl font-bold mb-2 text-brand-dark">G&M Steak Sandwich</h3>
+                        <p class="text-gray-600 mb-4">Shaved Ribeye, provolone, caramelized onions, and garlic aioli on an artisan roll.</p>
+                        <span class="text-xl font-bold text-gray-900">$15.99</span>
+                    </div>
+
+                    <!-- Menu Item Card -->
+                    <div class="bg-white rounded-lg shadow-lg p-6 transition-all duration-300 hover:shadow-brand-light/50 hover:scale-[1.02]">
+                        <h3 class="text-2xl font-bold mb-2 text-brand-dark">Zesty Steak Salad</h3>
+                        <p class="text-gray-600 mb-4">Flank steak, mixed greens, cherry tomatoes, avocado, and a cilantro-lime vinaigrette.</p>
+                        <span class="text-xl font-bold text-gray-900">$13.99</span>
+                    </div>
+
+                    <!-- Menu Item Card -->
+                    <div class="bg-white rounded-lg shadow-lg p-6 transition-all duration-300 hover:shadow-brand-light/50 hover:scale-[1.02]">
+                        <h3 class="text-2xl font-bold mb-2 text-brand-dark">Steak Bites (A La Carte)</h3>
+                        <p class="text-gray-600 mb-4">A shareable portion of our signature seared steak bites. Perfect for a protein boost.</p>
+                        <span class="text-xl font-bold text-gray-900">$9.99</span>
+                    </div>
+
+                    <!-- Menu Item Card -->
+                    <div class="bg-white rounded-lg shadow-lg p-6 transition-all duration-300 hover:shadow-brand-light/50 hover:scale-[1.02]">
+                        <h3 class="text-2xl font-bold mb-2 text-brand-dark">Truffle Fries</h3>
+                        <p class="text-gray-600 mb-4">Crispy fries tossed in truffle oil, parmesan, and fresh parsley.</p>
+                        <span class="text-xl font-bold text-gray-900">$5.99</span>
+                    </div>
+                    
+                    <!-- Menu Item Card -->
+                    <div class="bg-white rounded-lg shadow-lg p-6 transition-all duration-300 hover:shadow-brand-light/50 hover:scale-[1.02]">
+                        <h3 class="text-2xl font-bold mb-2 text-brand-dark">Roasted Asparagus</h3>
+                        <p class="text-gray-600 mb-4">Fire-roasted asparagus with a hint of lemon and sea salt.</p>
+                        <span class="text-xl font-bold text-gray-900">$4.99</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Interior Design ("Our Vibe") -->
+        <section id="vibe" class="py-20 bg-gray-50">
+            <div class="container mx-auto px-6">
+                <div class="flex flex-col md:flex-row items-center gap-12">
+                    <!-- Text Content -->
+                    <div class="w-full md:w-1/2">
+                        <h2 class="text-4xl md:text-5xl font-bold mb-6">Our Vibe</h2>
+                        <p class="text-lg text-gray-700 mb-4 leading-relaxed">
+                            Modern, clean, and efficient. We've designed our space for your convenience, not for a 3-hour dinner. 
+                        </p>
+                        <p class="text-lg text-gray-700 leading-relaxed">
+                            Expect minimalist design with warm, natural materials. It's the perfect backdrop to get in, get fueled, and get on with your day.
+                        </p>
+                    </div>
+                    
+                    <!-- Image -->
+                    <div class="w-full md:w-1/2">
+                        <img src="https://placehold.co/1000x700/f0f0f0/333333?text=Modern+QSR+Interior" 
+                             alt="Interior design plan of Gus and Moes"
+                             class="rounded-lg shadow-xl w-full h-auto object-cover">
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Section 5: Online Ordering -->
+        <section id="online" class="py-20">
+            <div class="container mx-auto px-6">
+                <div class="flex flex-col lg:flex-row-reverse items-center gap-12">
+                    <!-- Text Content -->
+                    <div class="w-full lg:w-1/2">
+                        <h2 class="text-4xl md:text-5xl font-bold mb-6">Seamless Online Ordering</h2>
+                        <p class="text-lg text-gray-700 mb-8 leading-relaxed">
+                            We value your time. Our online ordering is built to be as fast and high-quality as our steak. Here's what to expect:
+                        </p>
+                        <ul class="space-y-6">
+                            <li class="flex items-start">
+                                <span class="text-brand-DEFAULT font-bold text-2xl mr-4">1.</span>
+                                <div>
+                                    <h3 class="text-xl font-bold text-gray-900">Browse & Customize</h3>
+                                    <p class="text-gray-600">Our full menu is online. Add items, customize your cook, and pick your sides in just a few taps.</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-brand-DEFAULT font-bold text-2xl mr-4">2.</span>
+                                <div>
+                                    <h3 class="text-xl font-bold text-gray-900">Quick Checkout</h3>
+                                    <p class="text-gray-600">Securely pay in seconds. No-fuss, no-muss. We'll get to work immediately.</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-brand-DEFAULT font-bold text-2xl mr-4">3.</span>
+                                <div>
+                                    <h3 class="text-xl font-bold text-gray-900">Grab & Go</h3>
+                                    <p class="text-gray-600">Your premium steak meal will be hot, packed, and waiting for you at our dedicated pickup counter. No lines, just quality.</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Image -->
+                    <div class="w-full lg:w-1/2 flex justify-center">
+                        <img src="https://placehold.co/400x800/f0f0f0/333333?text=Online+Ordering+App" 
+                             alt="Screenshot of the Gus and Moes online ordering app"
+                             class="rounded-lg shadow-xl max-w-xs w-full h-auto">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 border-t border-gray-700 mt-20">
+        <div class="container mx-auto px-6 py-8 text-center text-gray-500">
+            <p>&copy; 2025 Gus and Moes. All Rights Reserved.</p>
+            <p class="text-sm mt-2">Premium Steak for Modern Life.</p>
+        </div>
+    </footer>
+
+    <!-- Simple JavaScript for Mobile Menu Toggle -->
+    <script>
+        const menuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const iconOpen = document.getElementById('icon-open');
+        const iconClose = document.getElementById('icon-close');
+
+        menuButton.addEventListener('click', () => {
+            // Toggle the 'hidden' class on the menu
+            mobileMenu.classList.toggle('hidden');
+            
+            // Toggle the icons
+            iconOpen.classList.toggle('hidden');
+            iconClose.classList.toggle('hidden');
+        });
+
+        // Optional: Close menu when a link is clicked
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                iconOpen.classList.remove('hidden');
+                iconClose.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
